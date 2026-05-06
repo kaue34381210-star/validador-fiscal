@@ -1,0 +1,12 @@
+# Lista de CNPJ/CPF para validação em lote
+# Linhas começando com # são ignoradas
+
+# CNPJs
+11.222.333/0001-81
+60.701.190/0001-04
+00.000.000/0001-91
+
+# CPFs
+111.444.777-35
+123.456.789-09
+000.000.000-00
